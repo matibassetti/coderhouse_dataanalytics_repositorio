@@ -15,7 +15,7 @@ CREATE TABLE Clientes(
 CREATE TABLE Productos(
   id_producto INT NOT NULL IDENTITY(1,1) PRIMARY KEY,
   descripcion VARCHAR(255) NOT NULL,
-  precio DECIMAL NOT NULL,
+  precio DECIMAL(10,2) NOT NULL,
   esta_activo INT
 );
 -- esta_activo (INT): 1 = activo, 0 = inactivo.
